@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap');
+
+@layer base {
+  :root {
+    --background: 42 35% 96%;
+    --foreground: 155 30% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 155 30% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 155 30% 12%;
+
+    --primary: 158 42% 32%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 42 25% 91%;
+    --secondary-foreground: 155 25% 18%;
+
+    --muted: 42 18% 93%;
+    --muted-foreground: 155 12% 42%;
+
+    --accent: 22 75% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 42 18% 87%;
+    --input: 42 18% 87%;
+    --ring: 158 42% 32%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 155 25% 18%;
+    --sidebar-primary: 158 42% 32%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 42 25% 91%;
+    --sidebar-accent-foreground: 155 25% 18%;
+    --sidebar-border: 42 18% 87%;
+    --sidebar-ring: 158 42% 32%;
+
+    /* Custom tokens */
+    --sage: 158 42% 32%;
+    --sage-light: 155 30% 88%;
+    --sage-dark: 158 45% 20%;
+    --warm: 22 75% 52%;
+    --warm-light: 30 55% 94%;
+    --cream: 42 35% 96%;
+    --cream-dark: 42 25% 91%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(158 42% 32%), hsl(165 35% 42%), hsl(22 75% 52%));
+    --gradient-subtle: linear-gradient(135deg, hsl(158 30% 90%), hsl(42 30% 95%), hsl(22 40% 93%));
+    --gradient-card: linear-gradient(160deg, hsl(0 0% 100%), hsl(42 30% 97%));
+    --gradient-warm: linear-gradient(135deg, hsl(22 75% 52%), hsl(12 80% 48%));
+    --shadow-soft: 0 4px 24px -4px hsl(158 42% 32% / 0.15);
+    --shadow-card: 0 1px 3px hsl(155 30% 12% / 0.04), 0 4px 12px hsl(155 30% 12% / 0.06);
+    --shadow-elevated: 0 8px 32px -8px hsl(155 30% 12% / 0.14), 0 2px 8px hsl(155 30% 12% / 0.06);
+    --shadow-glow: 0 0 40px -8px hsl(158 42% 32% / 0.25);
+
+    --font-display: 'Fraunces', serif;
+    --font-body: 'DM Sans', sans-serif;
+  }
+
+  .dark {
+    --background: 155 25% 7%;
+    --foreground: 42 25% 93%;
+
+    --card: 155 20% 11%;
+    --card-foreground: 42 25% 93%;
+
+    --popover: 155 20% 11%;
+    --popover-foreground: 42 25% 93%;
+
+    --primary: 158 45% 48%;
+    --primary-foreground: 155 25% 7%;
+
+    --secondary: 155 15% 16%;
+    --secondary-foreground: 42 20% 88%;
+
+    --muted: 155 12% 15%;
+    --muted-foreground: 42 12% 52%;
+
+    --accent: 22 65% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 155 12% 17%;
+    --input: 155 12% 17%;
+    --ring: 158 45% 48%;
+
+    --sidebar-background: 155 20% 9%;
+    --sidebar-foreground: 42 20% 88%;
+    --sidebar-primary: 158 45% 48%;
+    --sidebar-primary-foreground: 155 25% 7%;
+    --sidebar-accent: 155 15% 14%;
+    --sidebar-accent-foreground: 42 20% 88%;
+    --sidebar-border: 155 12% 17%;
+    --sidebar-ring: 158 45% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-gradient-hero {
+    background: var(--gradient-hero);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .bg-gradient-subtle {
+    background: var(--gradient-subtle);
+  }
+
+  .bg-gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+}
