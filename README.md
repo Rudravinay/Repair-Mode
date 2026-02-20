@@ -1,16 +1,37 @@
-Repair Mode — AI Relationship & Conflict Resolver
+# 💬 Repair Mode — Conflict Resolution Assistant
 
-People often fight because of tone misunderstandings, not intention.
-Our app helps users repair conversations by:
-Analyzing chat messages
-Detecting emotional tension
-Suggesting calmer, clearer responses
-Showing common ground between both sides
+Repair Mode is an AI-powered web application designed to help people handle difficult conversations, resolve conflicts, and communicate better during emotional situations.  
+The platform focuses on improving relationship communication through guided responses and thoughtful interaction support.
 
-This project is built with:
+🌐 Live Website: https://repair-mode.vercel.app/
 
+---
+
+## 🚀 Features
+
+- 🤝 Conflict conversation assistance
+- 💡 Suggests thoughtful responses during arguments or misunderstandings
+- 🧠 Emotion-aware communication guidance
+- ⚡ Fast and responsive modern UI
+- 📱 Mobile-friendly design
+- 🌍 Deployed for real-world usage
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js
+- JavaScript (ES6+)
 - Vite
-- TypeScript
-- React
-- shadcn-ui
+
+### UI & Styling
 - Tailwind CSS
+- Radix UI Components
+
+### Routing & State Management
+- React Router
+- TanStack React Query
+
+### Deployment
+- Vercel
